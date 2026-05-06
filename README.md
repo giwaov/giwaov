@@ -9,7 +9,7 @@
 
 **Protocol engineer.** I work on the internals of blockchain systems - virtual machines, compilers, consensus layers, and smart contract infrastructure.
 
-Currently contributing to **[Miden VM](https://github.com/0xMiden/miden-vm)** (STARK-based VM) and **[OpenGradient](https://github.com/OpenGradient)** (onchain ML inference).
+Currently contributing to **[Miden VM](https://github.com/0xMiden/miden-vm)** (STARK-based VM) 
 
 ---
 
